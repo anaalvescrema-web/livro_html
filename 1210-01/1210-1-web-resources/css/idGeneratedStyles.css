@@ -1,0 +1,99 @@
+body, div, dl, dt, dd, h1, h2, h3, h4, h5, h6, p, pre, code, blockquote, figure {
+	margin: 0;
+	padding: 2%;;
+	border-width:0;
+}
+body {
+	-epub-hyphens:auto;
+}
+div.Quadro-de-texto-b-sico {
+	border-style:solid;
+	margin-bottom: 90vh;
+}
+p.p {
+	color:#000000;
+	font-family:"Glau Variable", serif;
+	font-size:2vw;
+	font-variant:normal;
+	font-variation-settings:"wght" 430;
+	line-height:1.4;
+	margin-bottom:-2em;
+	margin-left:45%;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:justify;
+	text-align-last:left;
+	text-decoration:none;
+	text-indent:20px;
+	text-transform:none;
+	widows:1; 
+    hyphens: auto;
+    word-break: normal;
+    overflow-wrap: break-word; /* Para garantir que palavras muito longas não transbordem */
+
+}
+h1.title {
+	color:#000000;
+	font-family:"Glau Variable", serif;
+	font-size:15vw;
+	font-variant:normal;
+	font-variation-settings:"wght" 1000;
+	line-height:1.016;
+	margin-bottom:0;
+	margin-left:0;
+	margin-right:0;
+	margin-top:0;
+	orphans:1;
+	page-break-after:auto;
+	page-break-before:auto;
+	text-align:left;
+	text-decoration:none;
+	text-indent:0;
+	text-transform:none;
+	widows:1;
+}
+p._idGenParaOverride-1 {
+	page-break-after:always;
+}
+#_idContainer002 {
+	padding:40.26% 0% 0% 0%;
+	position:relative;
+	display:inline-block;
+	overflow:hidden;
+	width:100.00%;
+}
+img._idGenObjectAttribute-1 {
+	-ms-transform:translate(-27.735%,-28.858%) rotate(351.000deg) skew(-0.001deg) scale(1.361,3.270);
+	-ms-transform-origin:0% 0%;
+	-webkit-transform:translate(-27.735%,-28.858%) rotate(351.000deg) skew(-0.001deg) scale(1.361,3.270);
+	-webkit-transform-origin:0% 0%;
+	height:50.00%;
+	left:0px;
+	min-width:50%;
+	position:absolute;
+	top:0px;
+	transform:translate(-27.735%,-28.858%) rotate(351.000deg) skew(-0.001deg) scale(1.361,3.270);
+	transform:translate(-27.735%,-28.858%) rotate(351.000deg) skew(-0.001deg) scale(1.361,3.270);
+	transform-origin:0% 0%;
+	transform-origin:0% 0%;
+	width:50.00%;
+}
+div._idGenObjectLayout-1 {
+	text-align:center;
+}
+
+@media (max-width: 600px){
+	p.p {
+		margin-left:0;
+		margin-right:0;
+		font-size:125%;
+		margin-bottom:0;
+}
+	img._idGenObjectAttribute-1 {
+	height:100.00%;
+	min-width:100%;
+	width:100.00%;
+}}
